@@ -1,4 +1,5 @@
 import localFont from "next/font/local";
+import Navbar from "./components/Navbar";
 import "./globals.css";
 
 const geistSans = localFont({
@@ -23,7 +24,8 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <Navbar />
+        <div className="container my-4 lg:my-8">{children}</div>
       </body>
     </html>
   );
