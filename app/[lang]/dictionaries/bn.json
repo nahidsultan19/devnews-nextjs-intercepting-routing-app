@@ -1,8 +1,6 @@
 {
   "views": "ভিউস ",
-  "share": "শেয়ার ",
-  "uploadedOn": "আপলোড  তারিখ",
-  "save": "সংরক্ষণ ",
-  "followers": "অনুসারী ",
-  "follow": "অনুসরণ করা"
+  "upvotes": "আপভোটস",
+  "downvotes": "ডাউনভোটস",
+  "published_date": "প্রকাশের তারিখ"
 }

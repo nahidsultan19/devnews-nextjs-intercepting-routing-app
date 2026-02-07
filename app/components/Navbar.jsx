@@ -1,7 +1,9 @@
+import Link from "next/link";
+
 const Navbar = () => {
   return (
     <header className="container flex flex-col gap-6 md:flex-row md:items-center md:justify-between py-3">
-      <div className="flex items-center gap-4">
+      <Link href="/" className="flex items-center gap-4">
         <div className="rounded-2xl bg-gradient-to-br from-cyan-300 via-emerald-300 to-sky-400 p-[1px] shadow-[0_0_30px_rgba(94,234,212,0.25)]">
           <div className="flex h-12 w-12 items-center justify-center rounded-[15px] bg-[#0b0d12] text-lg font-semibold text-white">
             DN
@@ -13,7 +15,7 @@ const Navbar = () => {
             Signals from the builders shaping tomorrow.
           </p>
         </div>
-      </div>
+      </Link>
 
       <div className="flex w-full items-center md:max-w-md">
         <div className="relative w-full">

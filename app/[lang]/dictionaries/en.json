@@ -1,8 +1,6 @@
 {
   "views": "Views",
-  "share": "Share",
-  "published_date": "published date",
-  "save": "Save",
-  "followers": "Followers",
-  "follow": "Follow"
+  "upvotes": "Upvotes",
+  "downvotes": "Downvotes",
+  "published_date": "published date"
 }
